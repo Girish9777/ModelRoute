@@ -165,7 +165,7 @@ At concurrency 1, exact caching reduced p50 from **81.2 ms to 10.8 ms—86.7% lo
 The shortest path uses MockProvider and requires no provider key:
 
 ```powershell
-git clone https://github.com/ayushgoel001/ModelRoute.git
+git clone https://github.com/Girish9777/ModelRoute.git
 cd ModelRoute
 docker compose up --build -d
 ```
